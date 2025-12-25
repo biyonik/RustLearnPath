@@ -1,0 +1,13 @@
+[workspace]
+resolver = "2"
+
+members = [
+  "fundamentals/*",
+  "async/*",
+  "patterns/*",
+  "projects/*"
+]
+
+exclude = [
+  "notes",
+]

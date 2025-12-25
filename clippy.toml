@@ -1,0 +1,2 @@
+warn-on-all-wildcard-imports = true
+msrv = "1.75.0"

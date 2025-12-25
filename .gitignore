@@ -1,0 +1,95 @@
+####################################
+# Rust (Cargo)
+####################################
+
+# Build outputs
+target/
+
+# Cargo.lock
+# - Library geliştiriyorsan ignore et
+# - Binary / app geliştiriyorsan COMMIT et
+Cargo.lock
+
+# Rustfmt backup
+*.rs.bk
+
+# Incremental compilation cache
+**/target/
+
+####################################
+# IDE / Editor
+####################################
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# IntelliJ / RustRover / CLion
+.idea/
+*.iml
+
+# JetBrains local configs
+.intellij/
+.idea_modules/
+
+####################################
+# OS
+####################################
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+####################################
+# Logs & temp
+####################################
+
+*.log
+*.tmp
+*.swp
+*.swo
+
+####################################
+# Env files
+####################################
+
+.env
+.env.*
+!.env.example
+
+####################################
+# Coverage / profiling
+####################################
+
+coverage/
+*.profraw
+*.profdata
+
+####################################
+# Benchmarks output
+####################################
+
+criterion/
+
+####################################
+# WASM
+####################################
+
+pkg/
+dist/
+
+####################################
+# Docs build
+####################################
+
+/book/
+
+####################################
+# Custom
+####################################
+
+# Local notes
+notes/

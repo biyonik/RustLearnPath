@@ -1,0 +1,10 @@
+[build]
+# Daha temiz output
+rustflags = ["-Dwarnings"]
+
+[term]
+verbose = false
+color = "auto"
+
+[net]
+git-fetch-with-cli = true
